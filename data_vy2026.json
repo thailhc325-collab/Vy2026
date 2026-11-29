@@ -5885,6 +5885,15 @@
             "Nội dung": "HD học sinh tham gia các cuộc thi văn nghệ, TDTT, GDQP-AN do ngành GD tổ chức (Giải Ba)",
             "Số điểm": 40.0,
             "Ghi chú": "Giải Ba-Môn Cầu lông (Đôi nam)"
+        },
+        {
+            "Ngày": "29/11/2026",
+            "Cán bộ": "Nguyễn Thị Thuý",
+            "Tổ chuyên môn": "Tổ Lý-Hóa-Sinh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.1] Không ghi tên bài dạy",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 5, ngày 26/11/2026, Tiết 3, môn Sinh, Lớp 11A1"
         }
     ],
     "kscl_history": [
@@ -14662,6 +14671,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 27/11/2026 - Lương Thị Bích Vân",
             "Nội dung ghi nhận": "HD học sinh tham gia các cuộc thi văn nghệ, TDTT, GDQP-AN do ngành GD tổ chức (Giải Ba)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "29/11/2026",
+            "Người nhận": "Nguyễn Thị Thuý",
+            "Email cá nhân": "thuynt.c3.25.005@phutho.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 29/11/2026 - Nguyễn Thị Thuý",
+            "Nội dung ghi nhận": "[TC3.4.1] Không ghi tên bài dạy",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
