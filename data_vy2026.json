@@ -5993,6 +5993,15 @@
             "Nội dung": "[TC3.4.4] Không điểm danh, tên HS vắng",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 7, ngày 28/11/2026, Tiết 2, môn Toán, Lớp 12A5"
+        },
+        {
+            "Ngày": "11/12/2026",
+            "Cán bộ": "Nguyễn Thị Thanh Hải",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.1.1] Muộn hơn 15 phút hoặc bỏ giờ dạy (coi kiểm tra)",
+            "Số điểm": 4.0,
+            "Ghi chú": "Buổi chiều, Thứ 6, ngày 11/12/2026, Tiết 1, môn Toán, Lớp 10A8"
         }
     ],
     "kscl_history": [
@@ -14878,6 +14887,15 @@
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 29/11/2026 - Nguyễn Thị Tuyết",
             "Nội dung ghi nhận": "[TC3.4.4] Không điểm danh, tên HS vắng",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "11/12/2026",
+            "Người nhận": "Nguyễn Thị Thanh Hải",
+            "Email cá nhân": "nguyenthithanhhai.c3vinhyen@vinhphuc.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 11/12/2026 - Nguyễn Thị Thanh Hải",
+            "Nội dung ghi nhận": "[TC3.1.1] Muộn hơn 15 phút hoặc bỏ giờ dạy (coi kiểm tra)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
