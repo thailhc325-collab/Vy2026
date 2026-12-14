@@ -14924,6 +14924,15 @@
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 14/12/2026 - Nguyễn Thị Lan Phương(T)",
             "Nội dung ghi nhận": "[TC1.1.2] Không đeo thẻ",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "14/12/2026",
+            "Người nhận": "Trần Xuân Hoà",
+            "Email cá nhân": "Txh775@gmail.com",
+            "Phân loại": "ĐÃ HỦY/XÓA (ĐIỂM TRỪ)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo HỦY/XÓA ghi nhận Thi đua ngày 14/12/2026 - Trần Xuân Hoà",
+            "Nội dung ghi nhận": "[ĐÃ XÓA] [TC1.1.2] Không đeo thẻ",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
     "accounts": [
