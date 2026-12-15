@@ -6227,6 +6227,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn Ngữ văn (Kỳ trước 6.49 ➔ Kỳ này 6.47, Giảm 0.02 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Phùng Thị Hồng Minh",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Ngữ văn (Kỳ trước 6.67 ➔ Kỳ này 6.57, Giảm 0.10 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9466,6 +9475,19 @@
             "Chỉ số tăng": -0.02,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 250,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Phùng Thị Hồng Minh",
+            "Lớp": "12A2",
+            "Môn": "Ngữ văn",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 6.57,
+            "Điểm kỳ trước": 6.67,
+            "Chỉ số tăng": -0.1,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -9561,9 +9583,9 @@
             "teacher": "Phùng Thị Hồng Minh",
             "class": "12A2",
             "subject": "Ngữ văn",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.67,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 6.57,
+            "last_date": "15/12/2026"
         },
         "Phùng Thị Hồng Minh_12A3_Ngữ văn": {
             "teacher": "Phùng Thị Hồng Minh",
@@ -15494,6 +15516,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A1 Môn Ngữ văn - Lưu Thị Thúy Hồng",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn Ngữ văn (Kỳ trước 6.49 ➔ Kỳ này 6.47, Giảm 0.02 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Phùng Thị Hồng Minh",
+            "Email cá nhân": "minhpth.C3.25.001@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A2 Môn Ngữ văn - Phùng Thị Hồng Minh",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Ngữ văn (Kỳ trước 6.67 ➔ Kỳ này 6.57, Giảm 0.10 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
