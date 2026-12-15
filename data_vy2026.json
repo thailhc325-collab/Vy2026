@@ -6308,6 +6308,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Tiếng Anh (Kỳ trước 6.40 ➔ Kỳ này 5.41, Giảm 0.99 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Triệu Thị Hằng",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Tiếng Anh (Kỳ trước 5.19 ➔ Kỳ này 5.69, Tăng 0.50 điểm (+8.0 điểm))",
+            "Số điểm": 8.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9664,6 +9673,19 @@
             "Chỉ số tăng": -0.99,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 259,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Triệu Thị Hằng",
+            "Lớp": "12A3",
+            "Môn": "Tiếng Anh",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 5.69,
+            "Điểm kỳ trước": 5.19,
+            "Chỉ số tăng": 0.5,
+            "Điểm thi đua": 8.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10503,9 +10525,9 @@
             "teacher": "Triệu Thị Hằng",
             "class": "12A3",
             "subject": "Tiếng Anh",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 5.19,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 5.69,
+            "last_date": "15/12/2026"
         },
         "Triệu Thị Hằng_12A6_Tiếng Anh": {
             "teacher": "Triệu Thị Hằng",
@@ -15773,6 +15795,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A2 Môn Tiếng Anh - Đỗ Thị Thu Hiền",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Tiếng Anh (Kỳ trước 6.40 ➔ Kỳ này 5.41, Giảm 0.99 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Triệu Thị Hằng",
+            "Email cá nhân": "hangtt.c3.25.010@phutho.edu.vn",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A3 Môn Tiếng Anh - Triệu Thị Hằng",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Tiếng Anh (Kỳ trước 5.19 ➔ Kỳ này 5.69, Tăng 0.50 điểm (+8.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
