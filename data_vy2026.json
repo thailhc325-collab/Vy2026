@@ -6020,6 +6020,15 @@
             "Nội dung": "[TC3.4.3] Không ký xác nhận tiết dạy",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 5, ngày 10/12/2026, Tiết 1, môn Văn, Lớp 10A2"
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Thu Huyền",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.4] Không điểm danh, tên HS vắng",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 5, ngày 10/12/2026, Tiết 1, môn Văn, Lớp 10A2"
         }
     ],
     "kscl_history": [
@@ -14950,6 +14959,15 @@
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Nguyễn Thị Thu Huyền",
             "Nội dung ghi nhận": "[TC3.4.3] Không ký xác nhận tiết dạy",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Thị Thu Huyền",
+            "Email cá nhân": "huyenntt.c3.25.025@phutho.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Nguyễn Thị Thu Huyền",
+            "Nội dung ghi nhận": "[TC3.4.4] Không điểm danh, tên HS vắng",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
