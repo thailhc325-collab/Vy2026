@@ -6299,6 +6299,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Ngữ văn (Kỳ trước 6.36 ➔ Kỳ này 6.33, Giảm 0.03 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đỗ Thị Thu Hiền",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Tiếng Anh (Kỳ trước 6.40 ➔ Kỳ này 5.41, Giảm 0.99 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9642,6 +9651,19 @@
             "Chỉ số tăng": -0.03,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 258,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đỗ Thị Thu Hiền",
+            "Lớp": "12A2",
+            "Môn": "Tiếng Anh",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 5.41,
+            "Điểm kỳ trước": 6.4,
+            "Chỉ số tăng": -0.99,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10449,9 +10471,9 @@
             "teacher": "Đỗ Thị Thu Hiền",
             "class": "12A2",
             "subject": "Tiếng Anh",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.4,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 5.41,
+            "last_date": "15/12/2026"
         },
         "Đỗ Thị Thu Hiền_12A5_Tiếng Anh": {
             "teacher": "Đỗ Thị Thu Hiền",
@@ -15742,6 +15764,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A9 Môn Ngữ văn - Đỗ Thị Hải Yến",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Ngữ văn (Kỳ trước 6.36 ➔ Kỳ này 6.33, Giảm 0.03 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đỗ Thị Thu Hiền",
+            "Email cá nhân": "hiendtt.c3.25.005@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A2 Môn Tiếng Anh - Đỗ Thị Thu Hiền",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A2 - Môn Tiếng Anh (Kỳ trước 6.40 ➔ Kỳ này 5.41, Giảm 0.99 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
