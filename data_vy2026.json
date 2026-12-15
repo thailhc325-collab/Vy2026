@@ -6173,6 +6173,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Toán (Kỳ trước 5.04 ➔ Kỳ này 5.11, Tăng 0.07 điểm (+4.0 điểm))",
             "Số điểm": 4.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Tuyết",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn Toán (Kỳ trước 4.90 ➔ Kỳ này 5.65, Tăng 0.75 điểm (+8.0 điểm))",
+            "Số điểm": 8.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9334,6 +9343,19 @@
             "Chỉ số tăng": 0.07,
             "Điểm thi đua": 4.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 244,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Tuyết",
+            "Lớp": "12A5",
+            "Môn": "Toán",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 5.65,
+            "Điểm kỳ trước": 4.9,
+            "Chỉ số tăng": 0.75,
+            "Điểm thi đua": 8.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10133,9 +10155,9 @@
             "teacher": "Nguyễn Thị Tuyết",
             "class": "12A5",
             "subject": "Toán",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 4.9,
-            "last_date": "06/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 5.65,
+            "last_date": "15/12/2026"
         },
         "Đỗ Thị Thu Hiền_12A2_Tiếng Anh": {
             "teacher": "Đỗ Thị Thu Hiền",
@@ -15308,6 +15330,15 @@
             "Phân loại": "KSCL (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A4 Môn Toán - Nguyễn Thị Tuyết",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Toán (Kỳ trước 5.04 ➔ Kỳ này 5.11, Tăng 0.07 điểm (+4.0 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Thị Tuyết",
+            "Email cá nhân": "tuyetspt@gmail.com",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A5 Môn Toán - Nguyễn Thị Tuyết",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn Toán (Kỳ trước 4.90 ➔ Kỳ này 5.65, Tăng 0.75 điểm (+8.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
