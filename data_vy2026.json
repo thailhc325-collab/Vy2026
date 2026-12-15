@@ -6362,6 +6362,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Vật lý (Kỳ trước 5.99 ➔ Kỳ này 5.97, Giảm 0.02 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đào Thị Phương Lan",
+            "Tổ chuyên môn": "Tổ Lý-Hóa-Sinh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Vật lý (Kỳ trước 7.46 ➔ Kỳ này 7.41, Giảm 0.05 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9796,6 +9805,19 @@
             "Chỉ số tăng": -0.02,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 265,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đào Thị Phương Lan",
+            "Lớp": "12A8",
+            "Môn": "Vật lý",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.41,
+            "Điểm kỳ trước": 7.46,
+            "Chỉ số tăng": -0.05,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -9947,9 +9969,9 @@
             "teacher": "Đào Thị Phương Lan",
             "class": "12A8",
             "subject": "Vật lý",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 7.46,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.41,
+            "last_date": "15/12/2026"
         },
         "Đào Thị Phương Lan_12A9_Vật lý": {
             "teacher": "Đào Thị Phương Lan",
@@ -15959,6 +15981,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A3 Môn Vật lý - Lê Anh Tuấn",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Vật lý (Kỳ trước 5.99 ➔ Kỳ này 5.97, Giảm 0.02 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đào Thị Phương Lan",
+            "Email cá nhân": "landtp.C3.25.001@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A8 Môn Vật lý - Đào Thị Phương Lan",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Vật lý (Kỳ trước 7.46 ➔ Kỳ này 7.41, Giảm 0.05 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
