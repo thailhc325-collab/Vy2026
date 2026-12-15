@@ -6047,6 +6047,15 @@
             "Nội dung": "[TC3.4.4] Không điểm danh, tên HS vắng",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 5, ngày 10/12/2026, Tiết 2, môn Văn, Lớp 10A2"
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đỗ Thị Hải Yến",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.4] Không điểm danh, tên HS vắng",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 3, ngày 08/12/2026, Tiết 2, môn Văn, Lớp 11A1"
         }
     ],
     "kscl_history": [
@@ -15003,6 +15012,15 @@
             "Email cá nhân": "huyenntt.c3.25.025@phutho.edu.vn",
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Nguyễn Thị Thu Huyền",
+            "Nội dung ghi nhận": "[TC3.4.4] Không điểm danh, tên HS vắng",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đỗ Thị Hải Yến",
+            "Email cá nhân": "dothihaiyen.c3vinhyen@vinhphuc.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Đỗ Thị Hải Yến",
             "Nội dung ghi nhận": "[TC3.4.4] Không điểm danh, tên HS vắng",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
