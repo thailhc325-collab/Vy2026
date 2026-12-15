@@ -6497,6 +6497,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn CNNN (Kỳ trước 7.60 ➔ Kỳ này 6.22, Giảm 1.38 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Hòa",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn CNCN (Kỳ trước 8.50 ➔ Kỳ này 6.87, Giảm 1.63 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -10126,6 +10135,19 @@
             "Chỉ số tăng": -1.38,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 280,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Hòa",
+            "Lớp": "12A1",
+            "Môn": "CNCN",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 6.87,
+            "Điểm kỳ trước": 8.5,
+            "Chỉ số tăng": -1.63,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10917,9 +10939,9 @@
             "teacher": "Nguyễn Thị Hòa",
             "class": "12A1",
             "subject": "CNCN",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 8.5,
-            "last_date": "06/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 6.87,
+            "last_date": "15/12/2026"
         },
         "Nguyễn Thị Tuyết_12A5_Toán": {
             "teacher": "Nguyễn Thị Tuyết",
@@ -16424,6 +16446,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A4 Môn CNNN - Vũ Thị Hạnh",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn CNNN (Kỳ trước 7.60 ➔ Kỳ này 6.22, Giảm 1.38 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Thị Hòa",
+            "Email cá nhân": "hoant.c3.25.017@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A1 Môn CNCN - Nguyễn Thị Hòa",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn CNCN (Kỳ trước 8.50 ➔ Kỳ này 6.87, Giảm 1.63 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
