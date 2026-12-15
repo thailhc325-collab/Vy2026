@@ -6110,6 +6110,15 @@
             "Nội dung": "[TC3.4.1] Không ghi tên bài dạy",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 7, ngày 12/12/2026, Tiết 3, môn CNCN, Lớp 12A7"
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đỗ Anh Toản",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.2] Không ghi số tiết theo PPCT",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 7, ngày 12/12/2026, Tiết 3, môn CNCN, Lớp 12A7"
         }
     ],
     "kscl_history": [
@@ -15130,6 +15139,15 @@
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Đỗ Anh Toản",
             "Nội dung ghi nhận": "[TC3.4.1] Không ghi tên bài dạy",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đỗ Anh Toản",
+            "Email cá nhân": "toanda.C3.25.001@phutho.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 15/12/2026 - Đỗ Anh Toản",
+            "Nội dung ghi nhận": "[TC3.4.2] Không ghi số tiết theo PPCT",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
