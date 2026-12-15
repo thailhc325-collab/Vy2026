@@ -6443,6 +6443,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn Lịch sử (Kỳ trước 6.60 ➔ Kỳ này 7.50, Tăng 0.90 điểm (+10.0 điểm))",
             "Số điểm": 10.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Tuyết Mai",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Lịch sử (Kỳ trước 7.77 ➔ Kỳ này 7.65, Giảm 0.12 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9994,6 +10003,19 @@
             "Chỉ số tăng": 0.9,
             "Điểm thi đua": 10.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 274,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Tuyết Mai",
+            "Lớp": "12A6",
+            "Môn": "Lịch sử",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.65,
+            "Điểm kỳ trước": 7.77,
+            "Chỉ số tăng": -0.12,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10241,9 +10263,9 @@
             "teacher": "Nguyễn Tuyết Mai",
             "class": "12A6",
             "subject": "Lịch sử",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 7.77,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.65,
+            "last_date": "15/12/2026"
         },
         "Đào Thị Huệ_12A1_Lịch sử": {
             "teacher": "Đào Thị Huệ",
@@ -16238,6 +16260,15 @@
             "Phân loại": "KSCL (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A5 Môn Lịch sử - Nguyễn Tuyết Mai",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn Lịch sử (Kỳ trước 6.60 ➔ Kỳ này 7.50, Tăng 0.90 điểm (+10.0 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Tuyết Mai",
+            "Email cá nhân": "maint.c3.25.012@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A6 Môn Lịch sử - Nguyễn Tuyết Mai",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Lịch sử (Kỳ trước 7.77 ➔ Kỳ này 7.65, Giảm 0.12 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
