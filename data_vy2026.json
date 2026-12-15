@@ -6209,6 +6209,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Toán (Kỳ trước 6.32 ➔ Kỳ này 7.19, Tăng 0.87 điểm (+10.0 điểm))",
             "Số điểm": 10.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đại Văn Hải",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Toán (Kỳ trước 6.47 ➔ Kỳ này 7.18, Tăng 0.71 điểm (+10.0 điểm))",
+            "Số điểm": 10.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9422,6 +9431,19 @@
             "Chỉ số tăng": 0.87,
             "Điểm thi đua": 10.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 248,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đại Văn Hải",
+            "Lớp": "12A9",
+            "Môn": "Toán",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.18,
+            "Điểm kỳ trước": 6.47,
+            "Chỉ số tăng": 0.71,
+            "Điểm thi đua": 10.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -9461,9 +9483,9 @@
             "teacher": "Đại Văn Hải",
             "class": "12A9",
             "subject": "Toán",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.47,
-            "last_date": "06/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.18,
+            "last_date": "15/12/2026"
         },
         "Nguyễn Đức Thịnh_12A3_Toán": {
             "teacher": "Nguyễn Đức Thịnh",
@@ -15432,6 +15454,15 @@
             "Phân loại": "KSCL (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A8 Môn Toán - Nguyễn Đức Thịnh",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Toán (Kỳ trước 6.32 ➔ Kỳ này 7.19, Tăng 0.87 điểm (+10.0 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đại Văn Hải",
+            "Email cá nhân": "haidv.c3.25.002@phutho.edu.vn",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A9 Môn Toán - Đại Văn Hải",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Toán (Kỳ trước 6.47 ➔ Kỳ này 7.18, Tăng 0.71 điểm (+10.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
