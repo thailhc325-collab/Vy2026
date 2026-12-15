@@ -6281,6 +6281,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Ngữ văn (Kỳ trước 7.58 ➔ Kỳ này 7.50, Giảm 0.08 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Quỳnh Ngân",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Ngữ văn (Kỳ trước 6.88 ➔ Kỳ này 6.77, Giảm 0.11 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9598,6 +9607,19 @@
             "Chỉ số tăng": -0.08,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 256,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Quỳnh Ngân",
+            "Lớp": "12A8",
+            "Môn": "Ngữ văn",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 6.77,
+            "Điểm kỳ trước": 6.88,
+            "Chỉ số tăng": -0.11,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10453,9 +10475,9 @@
             "teacher": "Nguyễn Quỳnh Ngân",
             "class": "12A8",
             "subject": "Ngữ văn",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.88,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 6.77,
+            "last_date": "15/12/2026"
         },
         "Kim Thị Thu Hương_10A6_Vật lý": {
             "teacher": "Kim Thị Thu Hương",
@@ -15680,6 +15702,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A7 Môn Ngữ văn - Trịnh Thị Hoài Giang",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Ngữ văn (Kỳ trước 7.58 ➔ Kỳ này 7.50, Giảm 0.08 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Quỳnh Ngân",
+            "Email cá nhân": "quynhngan.vp@gmail.com",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A8 Môn Ngữ văn - Nguyễn Quỳnh Ngân",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A8 - Môn Ngữ văn (Kỳ trước 6.88 ➔ Kỳ này 6.77, Giảm 0.11 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
