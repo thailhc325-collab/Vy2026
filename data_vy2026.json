@@ -6335,6 +6335,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Tiếng Anh (Kỳ trước 5.96 ➔ Kỳ này 6.16, Tăng 0.20 điểm (+4.0 điểm))",
             "Số điểm": 4.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Trần Thị Thùy Linh",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Tiếng Anh (Kỳ trước 7.37 ➔ Kỳ này 7.43, Tăng 0.06 điểm (+4.0 điểm))",
+            "Số điểm": 4.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9730,6 +9739,19 @@
             "Chỉ số tăng": 0.2,
             "Điểm thi đua": 4.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 262,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Trần Thị Thùy Linh",
+            "Lớp": "12A7",
+            "Môn": "Tiếng Anh",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.43,
+            "Điểm kỳ trước": 7.37,
+            "Chỉ số tăng": 0.06,
+            "Điểm thi đua": 4.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10553,9 +10575,9 @@
             "teacher": "Trần Thị Thùy Linh",
             "class": "12A7",
             "subject": "Tiếng Anh",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 7.37,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.43,
+            "last_date": "15/12/2026"
         },
         "Đỗ Thị Thu Minh_12A8_Tiếng Anh": {
             "teacher": "Đỗ Thị Thu Minh",
@@ -15866,6 +15888,15 @@
             "Phân loại": "KSCL (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A6 Môn Tiếng Anh - Triệu Thị Hằng",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Tiếng Anh (Kỳ trước 5.96 ➔ Kỳ này 6.16, Tăng 0.20 điểm (+4.0 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Trần Thị Thùy Linh",
+            "Email cá nhân": "linhttt.c3.25.004@phutho.edu.vn",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A7 Môn Tiếng Anh - Trần Thị Thùy Linh",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Tiếng Anh (Kỳ trước 7.37 ➔ Kỳ này 7.43, Tăng 0.06 điểm (+4.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
