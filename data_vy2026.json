@@ -6452,6 +6452,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Lịch sử (Kỳ trước 7.77 ➔ Kỳ này 7.65, Giảm 0.12 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Bùi Thị Thơm",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn Địa lý (Kỳ trước 5.97 ➔ Kỳ này 5.99, Tăng 0.02 điểm (+4.0 điểm))",
+            "Số điểm": 4.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -10016,6 +10025,19 @@
             "Chỉ số tăng": -0.12,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 275,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Bùi Thị Thơm",
+            "Lớp": "12A1",
+            "Môn": "Địa lý",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 5.99,
+            "Điểm kỳ trước": 5.97,
+            "Chỉ số tăng": 0.02,
+            "Điểm thi đua": 4.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10231,9 +10253,9 @@
             "teacher": "Bùi Thị Thơm",
             "class": "12A1",
             "subject": "Địa lý",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 5.97,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 5.99,
+            "last_date": "15/12/2026"
         },
         "Bùi Thị Thơm_12A2_Địa lý": {
             "teacher": "Bùi Thị Thơm",
@@ -16269,6 +16291,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A6 Môn Lịch sử - Nguyễn Tuyết Mai",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A6 - Môn Lịch sử (Kỳ trước 7.77 ➔ Kỳ này 7.65, Giảm 0.12 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Bùi Thị Thơm",
+            "Email cá nhân": "thombt.c3.25.003@phutho.edu.vn",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A1 Môn Địa lý - Bùi Thị Thơm",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn Địa lý (Kỳ trước 5.97 ➔ Kỳ này 5.99, Tăng 0.02 điểm (+4.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
