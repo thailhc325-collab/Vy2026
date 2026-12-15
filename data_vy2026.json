@@ -6245,6 +6245,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Ngữ văn (Kỳ trước 6.47 ➔ Kỳ này 6.41, Giảm 0.06 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Thu Huyền",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Ngữ văn (Kỳ trước 6.78 ➔ Kỳ này 6.73, Giảm 0.05 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9510,6 +9519,19 @@
             "Chỉ số tăng": -0.06,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 252,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Thu Huyền",
+            "Lớp": "12A4",
+            "Môn": "Ngữ văn",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 6.73,
+            "Điểm kỳ trước": 6.78,
+            "Chỉ số tăng": -0.05,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -9621,9 +9643,9 @@
             "teacher": "Nguyễn Thị Thu Huyền",
             "class": "12A4",
             "subject": "Ngữ văn",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.78,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 6.73,
+            "last_date": "15/12/2026"
         },
         "Trịnh Thị Hoài Giang_12A5_Ngữ văn": {
             "teacher": "Trịnh Thị Hoài Giang",
@@ -15556,6 +15578,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A3 Môn Ngữ văn - Phùng Thị Hồng Minh",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Ngữ văn (Kỳ trước 6.47 ➔ Kỳ này 6.41, Giảm 0.06 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Thị Thu Huyền",
+            "Email cá nhân": "huyenntt.c3.25.025@phutho.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A4 Môn Ngữ văn - Nguyễn Thị Thu Huyền",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Ngữ văn (Kỳ trước 6.78 ➔ Kỳ này 6.73, Giảm 0.05 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
