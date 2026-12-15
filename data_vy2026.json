@@ -6389,6 +6389,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Hóa học (Kỳ trước 4.19 ➔ Kỳ này 3.61, Giảm 0.58 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 3, ngày 15/12/2026"
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Mai",
+            "Tổ chuyên môn": "Tổ Lý-Hóa-Sinh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Hóa học (Kỳ trước 6.74 ➔ Kỳ này 5.77, Giảm 0.97 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9862,6 +9871,19 @@
             "Chỉ số tăng": -0.58,
             "Điểm thi đua": -1.0,
             "Ghi chú": "Buổi sáng, Thứ 3, ngày 15/12/2026"
+        },
+        {
+            "ID": 268,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Nguyễn Thị Mai",
+            "Lớp": "12A9",
+            "Môn": "Hóa học",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 5.77,
+            "Điểm kỳ trước": 6.74,
+            "Chỉ số tăng": -0.97,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10045,9 +10067,9 @@
             "teacher": "Nguyễn Thị Mai",
             "class": "12A9",
             "subject": "Hóa học",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.74,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 5.77,
+            "last_date": "15/12/2026"
         },
         "Nguyễn Thị Thuý_12A9_Sinh học": {
             "teacher": "Nguyễn Thị Thuý",
@@ -16052,6 +16074,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A3 Môn Hóa học - Nguyễn Thị Mai",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Hóa học (Kỳ trước 4.19 ➔ Kỳ này 3.61, Giảm 0.58 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Nguyễn Thị Mai",
+            "Email cá nhân": "Mai1979vy@gmail.com",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A9 Môn Hóa học - Nguyễn Thị Mai",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A9 - Môn Hóa học (Kỳ trước 6.74 ➔ Kỳ này 5.77, Giảm 0.97 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
