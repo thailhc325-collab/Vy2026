@@ -6479,6 +6479,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Địa lý (Kỳ trước 7.01 ➔ Kỳ này 6.53, Giảm 0.48 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Trần Thanh Long",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn GDKTPL (Kỳ trước 6.91 ➔ Kỳ này 7.75, Tăng 0.84 điểm (+10.0 điểm))",
+            "Số điểm": 10.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -10082,6 +10091,19 @@
             "Chỉ số tăng": -0.48,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 278,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Trần Thanh Long",
+            "Lớp": "12A5",
+            "Môn": "GDKTPL",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.75,
+            "Điểm kỳ trước": 6.91,
+            "Chỉ số tăng": 0.84,
+            "Điểm thi đua": 10.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10281,9 +10303,9 @@
             "teacher": "Trần Thanh Long",
             "class": "12A5",
             "subject": "GDKTPL",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 6.91,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.75,
+            "last_date": "15/12/2026"
         },
         "Nguyễn Quỳnh Trang_12A6_GDKTPL": {
             "teacher": "Nguyễn Quỳnh Trang",
@@ -16362,6 +16384,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A7 Môn Địa lý - Bùi Thị Thơm",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A7 - Môn Địa lý (Kỳ trước 7.01 ➔ Kỳ này 6.53, Giảm 0.48 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Trần Thanh Long",
+            "Email cá nhân": "tranlonggdctk56@gmail.com",
+            "Phân loại": "KSCL (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A5 Môn GDKTPL - Trần Thanh Long",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A5 - Môn GDKTPL (Kỳ trước 6.91 ➔ Kỳ này 7.75, Tăng 0.84 điểm (+10.0 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
