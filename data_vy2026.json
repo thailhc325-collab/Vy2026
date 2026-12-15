@@ -6425,6 +6425,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Lịch sử (Kỳ trước 7.49 ➔ Kỳ này 7.46, Giảm 0.03 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đào Thị Huệ",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Lịch sử (Kỳ trước 7.46 ➔ Kỳ này 7.03, Giảm 0.43 điểm (Trừ 1 điểm))",
+            "Số điểm": 1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_history": [
@@ -9950,6 +9959,19 @@
             "Chỉ số tăng": -0.03,
             "Điểm thi đua": -1.0,
             "Ghi chú": ""
+        },
+        {
+            "ID": 272,
+            "Ngày": "15/12/2026",
+            "Cán bộ": "Đào Thị Huệ",
+            "Lớp": "12A4",
+            "Môn": "Lịch sử",
+            "Kỳ KSCL": "KSCL Lần 2",
+            "Điểm TB": 7.03,
+            "Điểm kỳ trước": 7.46,
+            "Chỉ số tăng": -0.43,
+            "Điểm thi đua": -1.0,
+            "Ghi chú": ""
         }
     ],
     "kscl_baselines": {
@@ -10221,9 +10243,9 @@
             "teacher": "Đào Thị Huệ",
             "class": "12A4",
             "subject": "Lịch sử",
-            "last_exam": "KSCL Lần 1",
-            "last_score": 7.46,
-            "last_date": "07/11/2026"
+            "last_exam": "KSCL Lần 2",
+            "last_score": 7.03,
+            "last_date": "15/12/2026"
         },
         "Nguyễn Thị Thanh Hải_10A2_Toán": {
             "teacher": "Nguyễn Thị Thanh Hải",
@@ -16176,6 +16198,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A3 Môn Lịch sử - Đào Thị Huệ",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A3 - Môn Lịch sử (Kỳ trước 7.49 ➔ Kỳ này 7.46, Giảm 0.03 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "15/12/2026",
+            "Người nhận": "Đào Thị Huệ",
+            "Email cá nhân": "daothihue.c3vinhyen@vinhphuc.edu.vn",
+            "Phân loại": "KSCL (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A4 Môn Lịch sử - Đào Thị Huệ",
+            "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A4 - Môn Lịch sử (Kỳ trước 7.46 ➔ Kỳ này 7.03, Giảm 0.43 điểm (Trừ 1 điểm))",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
