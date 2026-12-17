@@ -6506,6 +6506,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn CNCN (Kỳ trước 8.50 ➔ Kỳ này 6.87, Giảm 1.63 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "17/12/2026",
+            "Cán bộ": "Lê Hồng Thái",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC1.1.1] Trang phục không đúng quy định",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 5, ngày 17/12/2026"
         }
     ],
     "kscl_history": [
@@ -16455,6 +16464,15 @@
             "Phân loại": "KSCL (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Kết quả KSCL Lớp 12A1 Môn CNCN - Nguyễn Thị Hòa",
             "Nội dung ghi nhận": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn CNCN (Kỳ trước 8.50 ➔ Kỳ này 6.87, Giảm 1.63 điểm (Trừ 1 điểm))",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "17/12/2026",
+            "Người nhận": "Lê Hồng Thái",
+            "Email cá nhân": "thailh.c3.25@phutho.edu.vn",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 17/12/2026 - Lê Hồng Thái",
+            "Nội dung ghi nhận": "[TC1.1.1] Trang phục không đúng quy định",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
