@@ -6506,6 +6506,15 @@
             "Nội dung": "[KSCL KSCL Lần 2] Lớp 12A1 - Môn CNCN (Kỳ trước 8.50 ➔ Kỳ này 6.87, Giảm 1.63 điểm (Trừ 1 điểm))",
             "Số điểm": 1.0,
             "Ghi chú": ""
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Nguyễn Quỳnh Ngân",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Xếp thứ Nhất)",
+            "Số điểm": 10.0,
+            "Ghi chú": "Lớp xếp Nhất về nền nếp-Thi đua chào mừng ngày 22/12"
         }
     ],
     "kscl_history": [
@@ -16473,6 +16482,15 @@
             "Phân loại": "ĐÃ HỦY/XÓA (ĐIỂM TRỪ)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo HỦY/XÓA ghi nhận Thi đua ngày 17/12/2026 - Lê Hồng Thái",
             "Nội dung ghi nhận": "[ĐÃ XÓA] [TC1.1.1] Trang phục không đúng quy định",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Nguyễn Quỳnh Ngân",
+            "Email cá nhân": "quynhngan.vp@gmail.com",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Nguyễn Quỳnh Ngân",
+            "Nội dung ghi nhận": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Xếp thứ Nhất)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
