@@ -6893,6 +6893,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Nhì)",
             "Số điểm": 8.0,
             "Ghi chú": "01 Giải Nhì-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Đào Thị Huệ",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba)",
+            "Số điểm": 5.0,
+            "Ghi chú": "01 Giải Ba-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17247,6 +17256,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đào Thị Huệ",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Nhì)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Đào Thị Huệ",
+            "Email cá nhân": "daothihue.c3vinhyen@vinhphuc.edu.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đào Thị Huệ",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
