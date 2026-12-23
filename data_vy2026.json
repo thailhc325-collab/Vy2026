@@ -6866,6 +6866,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Nhất)",
             "Số điểm": 10.0,
             "Ghi chú": "01 Giải Nhất-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Trần Thanh Long",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 4 (Tổng: +20.0đ)",
+            "Số điểm": 20.0,
+            "Ghi chú": "04 Giải Ba-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17193,6 +17202,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Trần Thanh Long",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Nhất)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Trần Thanh Long",
+            "Email cá nhân": "tranlonggdctk56@gmail.com",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Trần Thanh Long",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 4 (Tổng: +20.0đ)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
