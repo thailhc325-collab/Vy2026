@@ -6686,6 +6686,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 3 (Tổng: +9.0đ)",
             "Số điểm": 9.0,
             "Ghi chú": "03 Giải KK-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Đỗ Anh Toản",
+            "Tổ chuyên môn": "Tổ Toán-Tin-CN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích)",
+            "Số điểm": 3.0,
+            "Ghi chú": "01 Giải KK-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -16833,6 +16842,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Nguyễn Quỳnh Ngân",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 3 (Tổng: +9.0đ)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Đỗ Anh Toản",
+            "Email cá nhân": "toanda.C3.25.001@phutho.edu.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đỗ Anh Toản",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
