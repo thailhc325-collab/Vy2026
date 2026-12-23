@@ -6785,6 +6785,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Nhất)",
             "Số điểm": 10.0,
             "Ghi chú": "01 Giải Nhất-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Đỗ Thị Thu Hiền",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
+            "Số điểm": 10.0,
+            "Ghi chú": "02 Giải Ba-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17031,6 +17040,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đỗ Thị Thu Hiền",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Nhất)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Đỗ Thị Thu Hiền",
+            "Email cá nhân": "hiendtt.c3.25.005@phutho.edu.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đỗ Thị Thu Hiền",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
