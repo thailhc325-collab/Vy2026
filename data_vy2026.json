@@ -6641,6 +6641,15 @@
             "Nội dung": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Xếp thứ Ba)",
             "Số điểm": 5.0,
             "Ghi chú": "Giải Ba-Tâng cầu."
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Đỗ Thị Thu Minh",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Đạt Khuyến khích)",
+            "Số điểm": 3.0,
+            "Ghi chú": "Giải KK-Tâng cầu."
         }
     ],
     "kscl_history": [
@@ -16743,6 +16752,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Khổng Thị Thảo",
             "Nội dung ghi nhận": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Xếp thứ Ba)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Đỗ Thị Thu Minh",
+            "Email cá nhân": "minhdtt2@phutho.gov.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Đỗ Thị Thu Minh",
+            "Nội dung ghi nhận": "Tham gia có chất lượng  các cuộc thi, phong trào phát động do BGH, BCH Đoàn tổ chức hoặc triển khai (Đạt Khuyến khích)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
