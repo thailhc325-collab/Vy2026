@@ -6938,6 +6938,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba)",
             "Số điểm": 5.0,
             "Ghi chú": "01 Giải Ba-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Bùi Thị Thơm",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 5 (Tổng: +15.0đ)",
+            "Số điểm": 15.0,
+            "Ghi chú": "05 Giải KK-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17337,6 +17346,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Bùi Thị Thơm",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Bùi Thị Thơm",
+            "Email cá nhân": "thombt.c3.25.003@phutho.edu.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Bùi Thị Thơm",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 5 (Tổng: +15.0đ)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
