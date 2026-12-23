@@ -6812,6 +6812,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
             "Số điểm": 10.0,
             "Ghi chú": "02 Giải Ba-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Khổng Thị Thảo",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 3 (Tổng: +9.0đ)",
+            "Số điểm": 9.0,
+            "Ghi chú": "03 Giải KK-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17085,6 +17094,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Trần Thị Thùy Linh",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Khổng Thị Thảo",
+            "Email cá nhân": "Khongthaovp92@gmail.com",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Khổng Thị Thảo",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 3 (Tổng: +9.0đ)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
