@@ -6830,6 +6830,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 2 (Tổng: +6.0đ)",
             "Số điểm": 6.0,
             "Ghi chú": "02 Giải KK-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "23/12/2026",
+            "Cán bộ": "Nguyễn Thị Thuý",
+            "Tổ chuyên môn": "Tổ Lý-Hóa-Sinh",
+            "Loại": "Điểm cộng",
+            "Nội dung": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
+            "Số điểm": 10.0,
+            "Ghi chú": "02 Giải Ba-HSG cấp trường L2"
         }
     ],
     "kscl_history": [
@@ -17121,6 +17130,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Nguyễn Thị Thuý",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 2 (Tổng: +6.0đ)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "23/12/2026",
+            "Người nhận": "Nguyễn Thị Thuý",
+            "Email cá nhân": "thuynt.c3.25.005@phutho.edu.vn",
+            "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Nguyễn Thị Thuý",
+            "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Ba) - Số giải: 2 (Tổng: +10.0đ)",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
