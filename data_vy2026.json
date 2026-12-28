@@ -6947,6 +6947,15 @@
             "Nội dung": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 5 (Tổng: +15.0đ)",
             "Số điểm": 15.0,
             "Ghi chú": "05 Giải KK-HSG cấp trường L2"
+        },
+        {
+            "Ngày": "28/12/2026",
+            "Cán bộ": "Nguyễn Hồng Quân",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.1] Không ghi tên bài dạy",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 5, ngày 17/12/2026, Tiết 4, môn GDTC, Lớp 11A6"
         }
     ],
     "kscl_history": [
@@ -17355,6 +17364,15 @@
             "Phân loại": "KHEN THƯỞNG (CỘNG ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo điểm Thi đua ngày 23/12/2026 - Bùi Thị Thơm",
             "Nội dung ghi nhận": "Chất lượng thi HSG cấp trường (Giải Khuyến khích) - Số giải: 5 (Tổng: +15.0đ)",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "28/12/2026",
+            "Người nhận": "Nguyễn Hồng Quân",
+            "Email cá nhân": "hongquantdntg@gmail.com",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 28/12/2026 - Nguyễn Hồng Quân",
+            "Nội dung ghi nhận": "[TC3.4.1] Không ghi tên bài dạy",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
