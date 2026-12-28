@@ -6956,6 +6956,15 @@
             "Nội dung": "[TC3.4.1] Không ghi tên bài dạy",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 5, ngày 17/12/2026, Tiết 4, môn GDTC, Lớp 11A6"
+        },
+        {
+            "Ngày": "28/12/2026",
+            "Cán bộ": "Nguyễn Hồng Quân",
+            "Tổ chuyên môn": "Tổ Sử-Địa-GDTC-GDKTPL-GDQPAN",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.2] Không ghi số tiết theo PPCT",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 5, ngày 17/12/2026, Tiết 4, môn GDTC, Lớp 11A6"
         }
     ],
     "kscl_history": [
@@ -17373,6 +17382,15 @@
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 28/12/2026 - Nguyễn Hồng Quân",
             "Nội dung ghi nhận": "[TC3.4.1] Không ghi tên bài dạy",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "28/12/2026",
+            "Người nhận": "Nguyễn Hồng Quân",
+            "Email cá nhân": "hongquantdntg@gmail.com",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 28/12/2026 - Nguyễn Hồng Quân",
+            "Nội dung ghi nhận": "[TC3.4.2] Không ghi số tiết theo PPCT",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
