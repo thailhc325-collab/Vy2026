@@ -7082,6 +7082,15 @@
             "Nội dung": "[TC3.4.3] Không ký xác nhận tiết dạy",
             "Số điểm": 1.0,
             "Ghi chú": "Buổi sáng, Thứ 6, ngày 25/12/2026, Tiết 4, môn Anh, Lớp 10A4"
+        },
+        {
+            "Ngày": "31/12/2026",
+            "Cán bộ": "Lê Thị Ánh Dương",
+            "Tổ chuyên môn": "Tổ Ngữ văn-Tiếng anh",
+            "Loại": "Điểm trừ",
+            "Nội dung": "[TC3.4.1] Không ghi tên bài dạy",
+            "Số điểm": 1.0,
+            "Ghi chú": "Buổi sáng, Thứ 3, ngày 29/12/2026, Tiết 5, môn Anh, Lớp 10A4"
         }
     ],
     "kscl_history": [
@@ -17625,6 +17634,15 @@
             "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
             "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 28/12/2026 - Lê Thị Ánh Dương",
             "Nội dung ghi nhận": "[TC3.4.3] Không ký xác nhận tiết dạy",
+            "Trạng thái Email": "Đã gửi thành công (200 OK)"
+        },
+        {
+            "Thời gian": "31/12/2026",
+            "Người nhận": "Lê Thị Ánh Dương",
+            "Email cá nhân": "duong5967@gmail.com",
+            "Phân loại": "VI PHẠM (TRỪ ĐIỂM)",
+            "Tiêu đề Email": "[THPT VĨNH YÊN] Thông báo Lỗi vi phạm ngày 31/12/2026 - Lê Thị Ánh Dương",
+            "Nội dung ghi nhận": "[TC3.4.1] Không ghi tên bài dạy",
             "Trạng thái Email": "Đã gửi thành công (200 OK)"
         }
     ],
